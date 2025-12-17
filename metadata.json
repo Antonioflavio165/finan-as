@@ -1,0 +1,5 @@
+{
+  "name": "Finanças IA",
+  "description": "Gerenciador de gastos inteligente com análise via Gemini.",
+  "requestFramePermissions": []
+}
